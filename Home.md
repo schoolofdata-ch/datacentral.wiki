@@ -13,9 +13,7 @@ If you need tools to edit some data right now, try these:
 
 **Online spreadsheets:** [Recline.js](http://okfnlabs.org/recline/), [Google](https://www.google.com/sheets/about/), [Ethercalc](https://ethercalc.org/)
 
-**Web based charts:** [D3.js](http://d3js.org), [Plot.ly](https://plot.ly/learn/), [Chartist.js](http://gionkunz.github.io/chartist-js/)
+**Web-based charts:** [D3.js](http://d3js.org), [Plot.ly](https://plot.ly/learn/), [Chartist.js](http://gionkunz.github.io/chartist-js/) - visit [dataviz.tools](http://dataviz.tools) for more.
 
-**Online data processing:** [R-Fiddle](http://www.r-fiddle.org), [Repl.it](https://repl.it/languages), [OpenRefine](http://openrefine.org/)
-
-More [Data wrangling tools](http://make.opendata.ch/wiki/resource:tools) (opendata.ch wiki)
+**Online data processing:** [R-Fiddle](http://www.r-fiddle.org), [Repl.it](https://repl.it/languages), [OpenRefine](http://openrefine.org/) - a list of data wrangling tools can be found at the [opendata.ch wiki](http://make.opendata.ch/wiki/resource:tools).
 
